@@ -74,8 +74,8 @@ stages:
     outs:
     - path: models
       hash: md5
-      md5: 18a123aa5fe76e9781b38f6ee20820f9.dir
-      size: 553538
+      md5: bc270c112cf39c9cdc0caf68fc647369.dir
+      size: 553537
       nfiles: 2
   evaluate:
     cmd: python src/evaluate.py
@@ -86,8 +86,8 @@ stages:
       size: 36998
     - path: models
       hash: md5
-      md5: 18a123aa5fe76e9781b38f6ee20820f9.dir
-      size: 553538
+      md5: bc270c112cf39c9cdc0caf68fc647369.dir
+      size: 553537
       nfiles: 2
     - path: src/bike.py
       hash: md5
@@ -111,8 +111,8 @@ stages:
       size: 36998
     - path: models
       hash: md5
-      md5: 18a123aa5fe76e9781b38f6ee20820f9.dir
-      size: 553538
+      md5: bc270c112cf39c9cdc0caf68fc647369.dir
+      size: 553537
       nfiles: 2
     - path: src/plot.py
       hash: md5
